@@ -148,5 +148,5 @@ It helps learners reduce debugging time and improve algorithmic thinking.
 🌐 IDE plugin integration
 🔐 Secure authentication
 
-## 🔍 System Architecture
+
 
